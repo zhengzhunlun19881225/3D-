@@ -1,0 +1,62 @@
+{
+  "method": "Blender Cycles: DIFFUSE, indirect only, color off; separate AO",
+  "samples": 24,
+  "diffuseBounces": 3,
+  "encoding": "RGB=log2(1+irradiance_over_pi)/log2(9), A=AO; linear data, flipY=false",
+  "entries": [
+    {
+      "node": "Baked_Architecture_A.001",
+      "file": "indirect-0.png",
+      "resolution": 1536,
+      "coverage": 0.72295167711046,
+      "indirectMean": 0.04626373574137688,
+      "aoMean": 0.26569563150405884,
+      "bytes": 1727051
+    },
+    {
+      "node": "Baked_Architecture_B.001",
+      "file": "indirect-1.png",
+      "resolution": 1536,
+      "coverage": 0.7830920749240451,
+      "indirectMean": 0.0550110898911953,
+      "aoMean": 0.258553147315979,
+      "bytes": 2065016
+    },
+    {
+      "node": "Baked_Architecture_C.001",
+      "file": "indirect-2.png",
+      "resolution": 1536,
+      "coverage": 0.524161868625217,
+      "indirectMean": 0.025248898193240166,
+      "aoMean": 0.20650692284107208,
+      "bytes": 1190523
+    },
+    {
+      "node": "Baked_Architecture_DE.001",
+      "file": "indirect-3.png",
+      "resolution": 1536,
+      "coverage": 0.9131745232476128,
+      "indirectMean": 0.025380179286003113,
+      "aoMean": 0.2146136611700058,
+      "bytes": 1953539
+    },
+    {
+      "node": "Baked_Ground.001",
+      "file": "indirect-4.png",
+      "resolution": 1024,
+      "coverage": 0.8280782699584961,
+      "indirectMean": 0.0008761952631175518,
+      "aoMean": 0.8888314962387085,
+      "bytes": 109647
+    },
+    {
+      "node": "Baked_Site.001",
+      "file": "indirect-5.png",
+      "resolution": 1024,
+      "coverage": 0.641077995300293,
+      "indirectMean": 0.016492370516061783,
+      "aoMean": 0.437019407749176,
+      "bytes": 472387
+    }
+  ]
+}

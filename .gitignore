@@ -1,0 +1,16 @@
+# Generated offline page and release archives
+/园区交互导览.html
+/dist/
+/checks/*.log
+/checks/*.npy
+/checks/*.jpg
+/checks/office-layout.json
+__pycache__/
+*.blend1
+*.blend2
+
+# Unused experimental engines and vehicle authoring files
+/src/vendor/cesium/
+/src/cesium-mode.js
+/assets/vehicles/*.blend
+/assets/vehicles/*.png

@@ -1,0 +1,264 @@
+{
+  "source": "/Users/alien/Documents/Codex/2026-10-14/wo/work/web_upgrade/source-model.glb",
+  "note": "Existing model floor grouping, not surveyed BIM",
+  "floors": [
+    {
+      "building": "A",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 10.5
+    },
+    {
+      "building": "A",
+      "floor": "F02",
+      "elevation": 10.5,
+      "height": 6.0
+    },
+    {
+      "building": "A",
+      "floor": "F03",
+      "elevation": 16.5,
+      "height": 5.0
+    },
+    {
+      "building": "A",
+      "floor": "F04",
+      "elevation": 21.5,
+      "height": 4.5
+    },
+    {
+      "building": "A",
+      "floor": "F05",
+      "elevation": 26,
+      "height": 4.5
+    },
+    {
+      "building": "A",
+      "floor": "F06",
+      "elevation": 30.5,
+      "height": 4.5
+    },
+    {
+      "building": "A",
+      "floor": "F07",
+      "elevation": 35,
+      "height": 4.5
+    },
+    {
+      "building": "A",
+      "floor": "F08",
+      "elevation": 39.5,
+      "height": 4.5
+    },
+    {
+      "building": "A",
+      "floor": "RF",
+      "elevation": 44,
+      "height": null
+    },
+    {
+      "building": "B1",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 6.6
+    },
+    {
+      "building": "B1",
+      "floor": "F02",
+      "elevation": 6.6,
+      "height": 5.700000000000001
+    },
+    {
+      "building": "B1",
+      "floor": "F03",
+      "elevation": 12.3,
+      "height": 5.599999999999998
+    },
+    {
+      "building": "B1",
+      "floor": "F04",
+      "elevation": 17.9,
+      "height": 5.600000000000001
+    },
+    {
+      "building": "B1",
+      "floor": "RF",
+      "elevation": 23.5,
+      "height": null
+    },
+    {
+      "building": "B2",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 6.6
+    },
+    {
+      "building": "B2",
+      "floor": "F02",
+      "elevation": 6.6,
+      "height": 5.700000000000001
+    },
+    {
+      "building": "B2",
+      "floor": "F03",
+      "elevation": 12.3,
+      "height": 5.599999999999998
+    },
+    {
+      "building": "B2",
+      "floor": "F04",
+      "elevation": 17.9,
+      "height": 5.600000000000001
+    },
+    {
+      "building": "B2",
+      "floor": "RF",
+      "elevation": 23.5,
+      "height": null
+    },
+    {
+      "building": "C1",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 8.3
+    },
+    {
+      "building": "C1",
+      "floor": "F02",
+      "elevation": 8.3,
+      "height": 6.5
+    },
+    {
+      "building": "C1",
+      "floor": "F03",
+      "elevation": 14.8,
+      "height": 4.5
+    },
+    {
+      "building": "C1",
+      "floor": "F04",
+      "elevation": 19.3,
+      "height": 4.0
+    },
+    {
+      "building": "C1",
+      "floor": "RF",
+      "elevation": 23.3,
+      "height": 4.899999999999999
+    },
+    {
+      "building": "C2",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 8.3
+    },
+    {
+      "building": "C2",
+      "floor": "F02",
+      "elevation": 8.3,
+      "height": 6.5
+    },
+    {
+      "building": "C2",
+      "floor": "F03",
+      "elevation": 14.8,
+      "height": 4.5
+    },
+    {
+      "building": "C2",
+      "floor": "F04",
+      "elevation": 19.3,
+      "height": 4.0
+    },
+    {
+      "building": "C2",
+      "floor": "RF",
+      "elevation": 23.3,
+      "height": 4.899999999999999
+    },
+    {
+      "building": "C3",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 8.6
+    },
+    {
+      "building": "C3",
+      "floor": "F02",
+      "elevation": 8.6,
+      "height": 7.200000000000001
+    },
+    {
+      "building": "C3",
+      "floor": "F03",
+      "elevation": 15.8,
+      "height": 3.599999999999998
+    },
+    {
+      "building": "C3",
+      "floor": "F04",
+      "elevation": 19.4,
+      "height": 4.0
+    },
+    {
+      "building": "C3",
+      "floor": "RF",
+      "elevation": 23.4,
+      "height": 4.900000000000002
+    },
+    {
+      "building": "D",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 4.2
+    },
+    {
+      "building": "D",
+      "floor": "F02",
+      "elevation": 4.2,
+      "height": 3.8
+    },
+    {
+      "building": "D",
+      "floor": "F03",
+      "elevation": 8,
+      "height": 3.8000000000000007
+    },
+    {
+      "building": "D",
+      "floor": "F04",
+      "elevation": 11.8,
+      "height": 3.799999999999999
+    },
+    {
+      "building": "D",
+      "floor": "F05",
+      "elevation": 15.6,
+      "height": 3.799999999999999
+    },
+    {
+      "building": "D",
+      "floor": "F06",
+      "elevation": 19.4,
+      "height": 2.700000000000003
+    },
+    {
+      "building": "D",
+      "floor": "RF",
+      "elevation": 22.1,
+      "height": null
+    },
+    {
+      "building": "E",
+      "floor": "F01",
+      "elevation": 0,
+      "height": 4.0
+    },
+    {
+      "building": "E",
+      "floor": "RF",
+      "elevation": 4.0,
+      "height": null
+    }
+  ]
+}

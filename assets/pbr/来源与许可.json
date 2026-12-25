@@ -1,0 +1,27 @@
+{
+  "license": "CC0",
+  "licenseURL": "https://polyhaven.com/license",
+  "assets": [
+    {
+      "id": "asphalt_02",
+      "source": "https://polyhaven.com/a/asphalt_02"
+    },
+    {
+      "id": "pavement_03",
+      "source": "https://polyhaven.com/a/pavement_03"
+    },
+    {
+      "id": "grass_ground",
+      "source": "https://polyhaven.com/a/grass_ground"
+    },
+    {
+      "id": "kloofendal_48d_partly_cloudy_puresky",
+      "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky"
+    },
+    {
+      "id": "island_tree_01",
+      "source": "https://polyhaven.com/a/island_tree_01"
+    }
+  ],
+  "processing": "1k PBR JPG recompression; grass hue graded for planted lawn; roughness packed to green channel of ORM; 1k HDR converted to six 512px sRGB cube faces; original downloads checked against Poly Haven MD5."
+}

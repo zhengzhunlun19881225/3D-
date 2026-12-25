@@ -1,0 +1,18 @@
+[
+  {
+    "model": "Sedan",
+    "triangles": 47152,
+    "parts": 11,
+    "bytes": 1195868,
+    "lodTriangles": 12692,
+    "lodBytes": 365956
+  },
+  {
+    "model": "SUV",
+    "triangles": 47248,
+    "parts": 11,
+    "bytes": 1198692,
+    "lodTriangles": 12715,
+    "lodBytes": 365536
+  }
+]
