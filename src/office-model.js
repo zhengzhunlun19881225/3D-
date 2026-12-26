@@ -4,7 +4,12 @@ import * as T from 'three';
 // while unpacking, so the camera, minimap and physics all use metres.
 export async function loadOffice(scene) {
   const tag = document.getElementById('office-data');
-  const bytes = Uint8Array.from(atob(tag.textContent.trim()), c => c.charCodeAt(0));
+  let bytes;
+  if (tag.dataset.src) {
+    const response = await fetch(tag.dataset.src);
+    if (!response.ok) throw new Error('办公室模型加载失败 ' + response.status);
+    bytes = new Uint8Array(await response.arrayBuffer());
+  } else bytes = Uint8Array.from(atob(tag.textContent.trim()), c => c.charCodeAt(0));
   const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
   const buffer = await new Response(stream).arrayBuffer();
   const data = new DataView(buffer);

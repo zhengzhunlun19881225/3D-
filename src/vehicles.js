@@ -2,7 +2,7 @@ import * as THREE from 'three';
 const triangleKey=(a,b,c)=>[a,b,c].sort((x,y)=>x-y).join(',');
 function named(o,name){for(let p=o;p;p=p.parent)if(p.userData.name===name||p.name===THREE.PropertyBinding.sanitizeNodeName(name))return true;return false;}
 export async function loadVehicleAssets(loader,assets){
- const parse=key=>{const encoded=assets[key].split(',')[1],bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));return loader.parseAsync(bytes.buffer,'');};
+ const parse=async key=>{let bytes;if(assets[key].startsWith('data:'))bytes=Uint8Array.from(atob(assets[key].split(',')[1]),c=>c.charCodeAt(0));else{const response=await fetch(assets[key]);if(!response.ok)throw new Error('车辆模型加载失败 '+response.status);bytes=new Uint8Array(await response.arrayBuffer());}return loader.parseAsync(bytes.buffer,'');};
  const models=await Promise.all(['vehicleSedan','vehicleSedanLod','vehicleSuv','vehicleSuvLod'].map(parse));return[[models[0],models[1]],[models[2],models[3]]];
 }
 export function replaceVehicles(root,models,layout){
