@@ -1,5 +1,9 @@
 # 广新园区 · 办公室漫游
 
+在线预览地址为 https://zhengzhunlun19881225.github.io/3D-/ ，办公室直达地址为 https://zhengzhunlun19881225.github.io/3D-/园区交互导览.html#office 。首次加载需要下载模型和材质，请等待加载完成。
+
+向本仓库 main 分支推送修改后，GitHub Actions 会运行 `.github/workflows/pages.yml`，重建并发布预览站点。在仓库 Settings → Pages 中选择 GitHub Actions 作为构建来源。也可以在 Actions 中手动运行 Deploy campus preview。运行 `python tools/build_site.py` 可在本地生成相同的 `_site` 静态站点目录。
+
 从 GitHub Releases 下载 `Guangxin-Campus-v1.0.0.zip`，完整解压后双击 `index.html` 打开园区，选择「楼层拆解」。如果下载的是仓库源码，请先运行 `python build.py` 生成离线页面。要直接显示展开的楼层，可在本地服务的 `园区交互导览.html` 地址后加 `#floors`。加 `#office` 可直达 A 区 4 层的 D 区主通道。
 
 新版包含工位上的笔记本、独立键盘、显示器及绿植，另增前台红掌特写。D、E、F 区、前台和会议室可点击「查看效果图」对照五张原图，点击「返回漫游」可继续操作。原始模型保存在 `Office.blend`。园区和办公室可离线使用。VR 部分外链内容需要联网，UE 串流需要另行运行服务。

@@ -1,6 +1,7 @@
 # Generated offline page and release archives
 /园区交互导览.html
 /dist/
+/_site/
 /checks/*.log
 /checks/*.npy
 /checks/*.jpg
