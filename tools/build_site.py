@@ -6,6 +6,7 @@ import sys
 import base64
 import hashlib
 import re
+import gzip
 
 root = Path(__file__).resolve().parents[1]
 subprocess.run([sys.executable, 'build.py'], cwd=root, check=True)
@@ -17,7 +18,12 @@ data_dir = site / 'data'
 data_dir.mkdir(exist_ok=True)
 html = (site / '园区交互导览.html').read_text(encoding='utf-8')
 for identifier, asset in [('model', 'campus.glb'), ('floor', 'floors.glb'), ('quality', 'b1-quality-entrance.glb'), ('office', 'office.bin.gz')]:
-    shutil.copy2(root / 'assets' / asset, data_dir / asset)
+    source = root / 'assets' / asset
+    if asset.endswith('.glb'):
+        asset += '.gz'
+        (data_dir / asset).write_bytes(gzip.compress(source.read_bytes(), compresslevel=6, mtime=0))
+    else:
+        shutil.copy2(source, data_dir / asset)
     html, count = re.subn(r'(<script id="' + identifier + r'-data" type="application/octet-stream")[^>]*>[^<]*</script>', r'\1 data-src="./data/' + asset + '"></script>', html)
     assert count == 1, identifier
 
